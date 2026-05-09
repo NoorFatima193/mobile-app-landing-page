@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mobile App Landing Page</title>
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="cssfile/mycssfile.css">
+</head>
+
+<body onload="showMessage()">
+
+    <!-- Navbar -->
+    <nav class="navbar container">
+        <h2 class="logo">MobileApp</h2>
+
+        <div class="nav-links">
+            <a href="index.html" class="nav-link">Home</a>
+            <a href="pages/Features.html" class="nav-link">Features</a>
+            <a href="pages/About.html" class="nav-link">About</a>
+            <a href="pages/Contact.html" class="nav-link">Contact</a>
+            <a href="pages/Login.html" class="nav-link">Login</a>
+            <a href="pages/Signup.html" class="nav-link">Signup</a>
+
+            <!-- ⭐ NEW REQUIRED LINK -->
+            <a href="pages/Dashboard.html" class="nav-link">Dashboard</a>
+        </div>
+    </nav>
+
+    <!-- Header Section -->
+    <section class="header center container">
+        <h1>Welcome to Our Mobile App</h1>
+
+        <p>
+            Smart, Fast and Secure Mobile Application for your daily life.
+        </p>
+
+        <p>
+            Manage your tasks, stay secure, and enjoy a modern user experience.
+        </p>
+
+        <button class="btn primary-btn medium-btn" onclick="downloadApp()">
+            Download Now
+        </button>
+    </section>
+
+    <!-- Cards Section -->
+    <section class="card-container container">
+
+        <div class="card center">
+            <img src="sources/fast.jpg" alt="Fast Performance App Feature">
+            <h3>Fast Performance</h3>
+            <p>Our app gives high speed and smooth performance.</p>
+        </div>
+
+        <div class="card center">
+            <img src="sources/secure.jpg" alt="Secure Data Protection Feature">
+            <h3>Secure Data</h3>
+            <p>Your data is fully protected with strong security.</p>
+        </div>
+
+        <div class="card center">
+            <img src="sources/easy.jpg" alt="Easy to Use Interface Feature">
+            <h3>Easy to Use</h3>
+            <p>Simple and beautiful interface for all users.</p>
+        </div>
+
+    </section>
+
+    <!-- Table Section -->
+    <section class="table-section container">
+        <h2 class="center">Pricing Plans</h2>
+
+        <table class="table">
+            <tr>
+                <th>Plan</th>
+                <th>Price</th>
+                <th>Users</th>
+            </tr>
+
+            <tr>
+                <td>Basic</td>
+                <td>$10</td>
+                <td>1 User</td>
+            </tr>
+
+            <tr>
+                <td>Standard</td>
+                <td>$20</td>
+                <td>5 Users</td>
+            </tr>
+
+            <tr>
+                <td>Premium</td>
+                <td>$30</td>
+                <td>Unlimited</td>
+            </tr>
+        </table>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer center">
+        <p>© 2026 Mobile App Landing Page | All Rights Reserved</p>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="Jsfile/myfile.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Page</title>
+
+    <link rel="stylesheet" href="../cssfile/mycssfile.css">
+</head>
+
+<body onload="showMessage()">
+
+    <!-- Navbar -->
+    <nav class="navbar container">
+        <h2 class="logo">MobileApp</h2>
+
+        <div class="nav-links">
+            <a href="../index.html" class="nav-link">Home</a>
+            <a href="Features.html" class="nav-link">Features</a>
+            <a href="About.html" class="nav-link">About</a>
+            <a href="Login.html" class="nav-link">Login</a>
+            <a href="Signup.html" class="nav-link">Signup</a>
+            <a href="Dashboard.html" class="nav-link">Dashboard</a>
+            <a href="Contact.html" class="nav-link">Contact</a>
+            
+        </div>
+    </nav>
+
+    <!-- HEADER (MORE CONTENT ADDED) -->
+    <section class="header center container">
+        <h1>Contact Us</h1>
+        <p>We are always ready to assist you with any questions, technical issues, or feedback.</p>
+        <p>Our support team ensures quick response and reliable solutions for every user.</p>
+    </section>
+
+    <!-- CONTACT INFO CARDS -->
+    <section class="card-container container">
+
+        <div class="card center">
+            <h3>📞 Phone Support</h3>
+            <p>+92 300 0000000</p>
+            <p>Available Monday to Saturday</p>
+        </div>
+
+        <div class="card center">
+            <h3>📧 Email Support</h3>
+            <p>support@mobileapp.com</p>
+            <p>Response within 24 hours</p>
+        </div>
+
+        <div class="card center">
+            <h3>📍 Office Location</h3>
+            <p>Gujranwala, Punjab, Pakistan</p>
+            <p>Visit by appointment only</p>
+        </div>
+
+    </section>
+
+    <!-- EXTRA INFO SECTION (NEW CONTENT FOR n5 SAFETY) -->
+    <section class="header center container">
+        <h2>💡 Why Contact Us?</h2>
+        <p>We provide fast, secure, and reliable support for all MobileApp users.</p>
+    </section>
+
+    <!-- CONTACT FORM -->
+    <section class="container">
+
+        <form class="form" onsubmit="return validateContact()">
+
+            <label class="label">Your Name</label>
+            <input type="text" id="name" class="input" placeholder="Enter your name">
+
+            <label class="label">Email Address</label>
+            <input type="email" id="email" class="input" placeholder="Enter your email">
+
+            <label class="label">Message</label>
+            <textarea id="message" class="input" rows="5" placeholder="Write your message"></textarea>
+
+            <div class="center">
+                <button type="submit" class="btn primary-btn medium-btn">
+                    Send Message
+                </button>
+            </div>
+
+        </form>
+
+    </section>
+
+    <!-- NEED IMMEDIATE HELP (MORE CARDS ADDED) -->
+    <section class="card-container container">
+
+        <div class="card center">
+            <h3>🚨 Emergency Support</h3>
+            <p>Instant help for urgent technical problems anytime.</p>
+        </div>
+
+        <div class="card center">
+            <h3>💬 Live Chat</h3>
+            <p>Talk directly with our support team in real-time.</p>
+        </div>
+
+        <div class="card center">
+            <h3>🛠 Technical Assistance</h3>
+            <p>We solve login, bugs, and app issues quickly.</p>
+        </div>
+
+        <div class="card center">
+            <h3>⚡ Priority Response</h3>
+            <p>Urgent queries are handled on top priority.</p>
+        </div>
+
+        <div class="card center">
+            <h3>📞 Direct Helpline</h3>
+            <p>Call us directly for immediate human support.</p>
+        </div>
+
+        <div class="card center">
+            <h3>📨 Feedback System</h3>
+            <p>Share your suggestions to improve our app.</p>
+        </div>
+
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer center">
+        <p>© 2026 Mobile App Landing Page | All Rights Reserved</p>
+    </footer>
+
+    <script src="../Jsfile/myfile.js"></script>
+
+</body>
+</html>

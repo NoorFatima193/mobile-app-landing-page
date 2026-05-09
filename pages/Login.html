@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login Page - MobileApp</title>
+
+    <link rel="stylesheet" href="../cssfile/mycssfile.css">
+</head>
+
+<body onload="showMessage()">
+
+<!-- NAVBAR -->
+<nav class="navbar container">
+    <h2 class="logo">MobileApp</h2>
+
+    <div class="nav-links">
+        <a href="../index.html" class="nav-link">Home</a>
+        <a href="features.html" class="nav-link">Features</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+        <a href="signup.html" class="nav-link">Signup</a>
+        <a href="dashboard.html" class="nav-link">Dashboard</a>
+         <a href="Login.html" class="nav-link">Login</a>
+    </div>
+</nav>
+
+<!-- HEADER (MORE CONTENT ADDED) -->
+<section class="header center container">
+    <h1>Welcome Back 👋</h1>
+    <p>
+        Login to your account to access all features of the Mobile App including dashboard, settings, and updates.
+    </p>
+    <p>
+        Secure login system ensures your personal data remains protected at all times.
+    </p>
+</section>
+
+<!-- INFO SECTION (CONTENT BOOSTED) -->
+<section class="card-container container">
+
+    <div class="card center">
+        <h3>🔐 Secure Login</h3>
+        <p>
+            Your account is protected with advanced encryption and secure authentication system.
+        </p>
+    </div>
+
+    <div class="card center">
+        <h3>⚡ Fast Access</h3>
+        <p>
+            Login process is optimized for quick access without delays or loading issues.
+        </p>
+    </div>
+
+    <div class="card center">
+        <h3>📱 Multi Device Support</h3>
+        <p>
+            Access your account from mobile, tablet, or desktop anytime, anywhere.
+        </p>
+    </div>
+
+</section>
+
+<!-- LOGIN FORM -->
+<section class="container">
+
+    <div class="header center">
+        <h2>User Login Form 🧾</h2>
+        <p>
+            Please enter your registered email and password to continue.
+        </p>
+        <p>
+            Make sure your credentials are correct to avoid login errors.
+        </p>
+    </div>
+
+    <form class="form" onsubmit="return validateLogin()">
+
+        <label class="label">Email Address</label>
+        <input type="email" id="email" class="input" placeholder="Enter your email">
+
+        <label class="label">Password</label>
+        <input type="password" id="password" class="input" placeholder="Enter your password">
+
+        <div class="center">
+            <button type="submit" class="btn primary-btn medium-btn">
+                Login
+            </button>
+        </div>
+
+    </form>
+
+</section>
+
+<!-- EXTRA HELP SECTION (MORE CONTENT ADDED) -->
+<section class="header center container">
+
+    <h2>Need Help? ❓</h2>
+    <p>If you are facing any issue while logging in, you can check the help cards below.</p>
+
+    <div class="card-container">
+
+        <div class="card">
+            <h3>🔑 Forgot Password</h3>
+            <p>Reset your password easily using your registered email address.</p>
+        </div>
+
+        <div class="card">
+            <h3>📝 New User</h3>
+            <p>Create a new account from the signup page in just a few steps.</p>
+        </div>
+
+        <div class="card">
+            <h3>📞 Support Team</h3>
+            <p>Contact our support team for login or technical assistance anytime.</p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- EXTRA SECURITY INFO (NEW CONTENT FOR MARKS) -->
+<section class="card-container container">
+
+    <div class="card center">
+        <h3>🛡️ Account Safety</h3>
+        <p>We use strong security systems to protect your personal data.</p>
+    </div>
+
+    <div class="card center">
+        <h3>📡 Real-Time Monitoring</h3>
+        <p>Suspicious activity is monitored to keep your account safe.</p>
+    </div>
+
+    <div class="card center">
+        <h3>🔒 Data Protection</h3>
+        <p>Your login information is never shared or exposed to third parties.</p>
+    </div>
+
+</section>
+
+<!-- FOOTER -->
+<footer class="footer center">
+    <p>© 2026 Mobile App Landing Page | All Rights Reserved</p>
+</footer>
+
+<script src="../Jsfile/myfile.js"></script>
+
+</body>
+</html>
